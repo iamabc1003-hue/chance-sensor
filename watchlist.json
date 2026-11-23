@@ -136,6 +136,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 350000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 350000
       }
     ]
   },
@@ -199,6 +203,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -264,70 +272,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
-      }
-    ]
-  },
-  "1942280": {
-    "name": "Brotato",
-    "url": "https://store.steampowered.com/app/1942280/",
-    "tags": [],
-    "first_detected": "2026-08-17",
-    "weekly_data": [
-      {
-        "date": "2026-08-17",
-        "owners_mid": 3500000
       },
       {
-        "date": "2026-08-24",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-08-31",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 3500000
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -391,6 +339,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -456,6 +408,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
       }
     ]
   },
@@ -519,6 +475,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -660,146 +620,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
-      }
-    ]
-  },
-  "2527500": {
-    "name": "MiSide",
-    "url": "https://store.steampowered.com/app/2527500/",
-    "tags": [],
-    "first_detected": "2026-04-06",
-    "weekly_data": [
-      {
-        "date": "2026-04-06",
-        "owners_mid": 1500000
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-11-23",
         "owners_mid": 1500000
-      },
-      {
-        "date": "2026-04-13",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-04-20",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-04-27",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-05-04",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-05-11",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-05-18",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-05-25",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-06-01",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-06-08",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-06-15",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-06-22",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-06-29",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-07-06",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-07-13",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-07-20",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-07-27",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-08-03",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-08-10",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-08-24",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-08-31",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 1500000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 3500000
       }
     ]
   },
@@ -939,6 +763,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -1080,145 +908,9 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
-      }
-    ]
-  },
-  "2142790": {
-    "name": "Fields of Mistria",
-    "url": "https://store.steampowered.com/app/2142790/",
-    "tags": [],
-    "first_detected": "2026-04-06",
-    "weekly_data": [
-      {
-        "date": "2026-04-06",
-        "owners_mid": 750000
       },
       {
-        "date": "2026-04-06",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-04-13",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-04-20",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-04-27",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-05-04",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-05-11",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-05-18",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-05-25",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-06-01",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-06-08",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-06-15",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-06-22",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-06-29",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-07-06",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-07-13",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-07-20",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-07-27",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-08-03",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-08-10",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-08-24",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-08-31",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -1360,6 +1052,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
       }
     ]
   },
@@ -1419,6 +1115,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -1480,6 +1180,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -1539,6 +1243,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -1600,6 +1308,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -1659,6 +1371,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -1720,66 +1436,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
-      }
-    ]
-  },
-  "1746030": {
-    "name": "Murders on the Yangtze River",
-    "url": "https://store.steampowered.com/app/1746030/",
-    "tags": [],
-    "first_detected": "2026-08-24",
-    "weekly_data": [
-      {
-        "date": "2026-08-24",
-        "owners_mid": 350000
       },
       {
-        "date": "2026-08-31",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 350000
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -1840,126 +1500,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
-      }
-    ]
-  },
-  "397740": {
-    "name": "Hylics",
-    "url": "https://store.steampowered.com/app/397740/",
-    "tags": [],
-    "first_detected": "2026-08-24",
-    "weekly_data": [
-      {
-        "date": "2026-08-24",
-        "owners_mid": 350000
       },
       {
-        "date": "2026-08-31",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 350000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 350000
-      }
-    ]
-  },
-  "1989270": {
-    "name": "Slay the Princess — The Pristine Cut",
-    "url": "https://store.steampowered.com/app/1989270/",
-    "tags": [],
-    "first_detected": "2026-08-24",
-    "weekly_data": [
-      {
-        "date": "2026-08-24",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-08-31",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 750000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 1500000
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -2019,6 +1563,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -2080,65 +1628,9 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
-      }
-    ]
-  },
-  "1687950": {
-    "name": "Persona 5 Royal",
-    "url": "https://store.steampowered.com/app/1687950/",
-    "tags": [],
-    "first_detected": "2026-08-24",
-    "weekly_data": [
-      {
-        "date": "2026-08-24",
-        "owners_mid": 3500000
       },
       {
-        "date": "2026-08-31",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -2276,6 +1768,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -2351,6 +1847,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -2428,6 +1928,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -2491,6 +1995,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -2556,6 +2064,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
       }
     ]
   },
@@ -2615,6 +2127,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -2676,6 +2192,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -2736,66 +2256,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
-      }
-    ]
-  },
-  "457140": {
-    "name": "Oxygen Not Included",
-    "url": "https://store.steampowered.com/app/457140/",
-    "tags": [],
-    "first_detected": "2026-08-17",
-    "weekly_data": [
-      {
-        "date": "2026-08-17",
-        "owners_mid": 3500000
       },
       {
-        "date": "2026-08-31",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-07",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-14",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-21",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-09-28",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-05",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-12",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-19",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-10-26",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-02",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-09",
-        "owners_mid": 3500000
-      },
-      {
-        "date": "2026-11-16",
-        "owners_mid": 3500000
+        "date": "2026-11-23",
+        "owners_mid": 1500000
       }
     ]
   },
@@ -2855,6 +2319,10 @@
       },
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -2916,6 +2384,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -2928,18 +2400,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
-      }
-    ]
-  },
-  "2291760": {
-    "name": "Papa's Freezeria Deluxe",
-    "url": "https://store.steampowered.com/app/2291760/",
-    "tags": [],
-    "first_detected": "2026-11-16",
-    "weekly_data": [
+      },
       {
-        "date": "2026-11-16",
-        "owners_mid": 350000
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -2951,6 +2415,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -2964,18 +2432,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 350000
-      }
-    ]
-  },
-  "2231450": {
-    "name": "Pizza Tower",
-    "url": "https://store.steampowered.com/app/2231450/",
-    "tags": [],
-    "first_detected": "2026-11-16",
-    "weekly_data": [
+      },
       {
-        "date": "2026-11-16",
-        "owners_mid": 1500000
+        "date": "2026-11-23",
+        "owners_mid": 350000
       }
     ]
   },
@@ -2988,18 +2448,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
-      }
-    ]
-  },
-  "1931770": {
-    "name": "Chants of Sennaar",
-    "url": "https://store.steampowered.com/app/1931770/",
-    "tags": [],
-    "first_detected": "2026-11-16",
-    "weekly_data": [
+      },
       {
-        "date": "2026-11-16",
-        "owners_mid": 350000
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -3011,6 +2463,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 350000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 350000
       }
     ]
@@ -3024,6 +2480,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -3035,6 +2495,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 350000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 350000
       }
     ]
@@ -3048,6 +2512,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -3059,6 +2527,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -3072,6 +2544,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
       }
     ]
   },
@@ -3083,6 +2559,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 1500000
       }
     ]
@@ -3096,6 +2576,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -3107,6 +2591,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 3500000
       }
     ]
@@ -3120,18 +2608,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
-      }
-    ]
-  },
-  "2379780": {
-    "name": "Balatro",
-    "url": "https://store.steampowered.com/app/2379780/",
-    "tags": [],
-    "first_detected": "2026-11-16",
-    "weekly_data": [
+      },
       {
-        "date": "2026-11-16",
-        "owners_mid": 3500000
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   },
@@ -3144,17 +2624,9 @@
       {
         "date": "2026-11-16",
         "owners_mid": 750000
-      }
-    ]
-  },
-  "2415010": {
-    "name": "A Date with Death",
-    "url": "https://store.steampowered.com/app/2415010/",
-    "tags": [],
-    "first_detected": "2026-11-16",
-    "weekly_data": [
+      },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -3168,6 +2640,10 @@
       {
         "date": "2026-11-16",
         "owners_mid": 1500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
       }
     ]
   },
@@ -3179,6 +2655,10 @@
     "weekly_data": [
       {
         "date": "2026-11-16",
+        "owners_mid": 750000
+      },
+      {
+        "date": "2026-11-23",
         "owners_mid": 750000
       }
     ]
@@ -3192,6 +2672,166 @@
       {
         "date": "2026-11-16",
         "owners_mid": 3500000
+      },
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
+      }
+    ]
+  },
+  "1055540": {
+    "name": "A Short Hike",
+    "url": "https://store.steampowered.com/app/1055540/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 350000
+      }
+    ]
+  },
+  "1089980": {
+    "name": "The Henry Stickmin Collection",
+    "url": "https://store.steampowered.com/app/1089980/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
+      }
+    ]
+  },
+  "1129190": {
+    "name": "Our Life: Beginnings & Always",
+    "url": "https://store.steampowered.com/app/1129190/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
+      }
+    ]
+  },
+  "1144400": {
+    "name": "Senren＊Banka",
+    "url": "https://store.steampowered.com/app/1144400/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
+      }
+    ]
+  },
+  "1170880": {
+    "name": "Grimm's Hollow",
+    "url": "https://store.steampowered.com/app/1170880/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
+      }
+    ]
+  },
+  "1230140": {
+    "name": "ATRI -My Dear Moments-",
+    "url": "https://store.steampowered.com/app/1230140/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 350000
+      }
+    ]
+  },
+  "1040200": {
+    "name": "Crime Scene Cleaner",
+    "url": "https://store.steampowered.com/app/1040200/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
+      }
+    ]
+  },
+  "1082430": {
+    "name": "Before Your Eyes",
+    "url": "https://store.steampowered.com/app/1082430/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 350000
+      }
+    ]
+  },
+  "250320": {
+    "name": "The Wolf Among Us",
+    "url": "https://store.steampowered.com/app/250320/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
+      }
+    ]
+  },
+  "32470": {
+    "name": "STAR WARS Empire at War - Gold Pack",
+    "url": "https://store.steampowered.com/app/32470/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 1500000
+      }
+    ]
+  },
+  "1289310": {
+    "name": "Helltaker",
+    "url": "https://store.steampowered.com/app/1289310/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 3500000
+      }
+    ]
+  },
+  "288160": {
+    "name": "The Room",
+    "url": "https://store.steampowered.com/app/288160/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
+      }
+    ]
+  },
+  "1240210": {
+    "name": "There Is No Game: Wrong Dimension",
+    "url": "https://store.steampowered.com/app/1240210/",
+    "tags": [],
+    "first_detected": "2026-11-23",
+    "weekly_data": [
+      {
+        "date": "2026-11-23",
+        "owners_mid": 750000
       }
     ]
   }
